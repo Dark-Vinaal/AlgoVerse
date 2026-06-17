@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scientific Calculator — LogicLab JS</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <div class="background-glow"></div>
+  <div class="grid-overlay"></div>
+
+  <nav class="navbar">
+    <a href="../index.html" class="navbar__brand">
+      <span class="navbar__brand-icon">⚡</span>
+      LogicLab JS
+    </a>
+    <button class="navbar__toggle" id="navToggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="navbar__links" id="navLinks">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../index.html#tools-loop">Tools</a></li>
+      <li><a href="../index.html#categories">Categories</a></li>
+    </ul>
+  </nav>
+
+  <main class="page-main">
+    <div class="page-header">
+      <nav class="page-header__breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a>
+        <span>/</span>
+        <a href="../categories/mathematical.html">Mathematical Utilities</a>
+        <span>/</span>
+        <span>Scientific Calculator</span>
+      </nav>
+      <h1 class="page-header__title">Scientific Calculator</h1>
+      <p class="page-header__desc">Perform basic and scientific calculations.</p>
+    </div>
+    <div class="tool-container">
+      <div class="tool-panel">
+        <h2 class="tool-panel__title">Scientific Calculator</h2>
+        <p class="tool-panel__subtitle">Perform basic and scientific calculations.</p>
+
+      <input type="text" class="sci-display" id="sciDisplay" readonly placeholder="0" />
+      <div class="sci-grid">
+        <button class="sci-key" data-action="clear" data-val="C">C</button>
+        <button class="sci-key" data-action="backspace" data-val="⌫">⌫</button>
+        <button class="sci-key sci-key--operator" data-action="func" data-val="√(">√</button>
+        <button class="sci-key sci-key--operator" data-action="func" data-val="^">x^y</button>
+        <button class="sci-key" data-val="7">7</button>
+        <button class="sci-key" data-val="8">8</button>
+        <button class="sci-key" data-val="9">9</button>
+        <button class="sci-key sci-key--operator" data-val="÷">÷</button>
+        <button class="sci-key" data-val="4">4</button>
+        <button class="sci-key" data-val="5">5</button>
+        <button class="sci-key" data-val="6">6</button>
+        <button class="sci-key sci-key--operator" data-val="×">×</button>
+        <button class="sci-key" data-val="1">1</button>
+        <button class="sci-key" data-val="2">2</button>
+        <button class="sci-key" data-val="3">3</button>
+        <button class="sci-key sci-key--operator" data-val="-">−</button>
+        <button class="sci-key sci-key--wide" data-val="0">0</button>
+        <button class="sci-key" data-val=".">.</button>
+        <button class="sci-key sci-key--operator" data-val="+">+</button>
+        <button class="sci-key sci-key--equals" data-action="equals" data-val="=">=</button>
+      </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p class="footer__brand">LogicLab JS</p>
+    <p class="footer__text">Built with precision by Vinaal R · Pure Vanilla HTML, CSS &amp; JavaScript</p>
+  </footer>
+
+  <script src="../js/all-tools.js"></script>
+  <script src="../js/pages.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      initNavToggle();
+      initScientific();
+    });
+  </script>
+</body>
+</html>

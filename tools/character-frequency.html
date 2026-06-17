@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Character Frequency — LogicLab JS</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <div class="background-glow"></div>
+  <div class="grid-overlay"></div>
+
+  <nav class="navbar">
+    <a href="../index.html" class="navbar__brand">
+      <span class="navbar__brand-icon">⚡</span>
+      LogicLab JS
+    </a>
+    <button class="navbar__toggle" id="navToggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="navbar__links" id="navLinks">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../index.html#tools-loop">Tools</a></li>
+      <li><a href="../index.html#categories">Categories</a></li>
+    </ul>
+  </nav>
+
+  <main class="page-main">
+    <div class="page-header">
+      <nav class="page-header__breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a>
+        <span>/</span>
+        <a href="../categories/string.html">String Utilities</a>
+        <span>/</span>
+        <span>Character Frequency</span>
+      </nav>
+      <h1 class="page-header__title">Character Frequency</h1>
+      <p class="page-header__desc">Analyze how often each character appears in text.</p>
+    </div>
+    <div class="tool-container">
+      <div class="tool-panel">
+        <h2 class="tool-panel__title">Character Frequency</h2>
+        <p class="tool-panel__subtitle">Analyze how often each character appears in text.</p>
+
+      <div class="form-group">
+        <label for="charFreqInput">Enter text</label>
+        <textarea id="charFreqInput" placeholder="Type or paste your text here..."></textarea>
+      </div>
+      <button class="btn-primary" id="calcBtn">Analyze</button>
+      <div class="tool-result" id="charFreqResult"></div>
+      <div class="freq-output" id="charFreqOutput"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p class="footer__brand">LogicLab JS</p>
+    <p class="footer__text">Built with precision by Vinaal R · Pure Vanilla HTML, CSS &amp; JavaScript</p>
+  </footer>
+
+  <script src="../js/all-tools.js"></script>
+  <script src="../js/pages.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      initNavToggle();
+      initCharacterFrequency();
+    });
+  </script>
+</body>
+</html>

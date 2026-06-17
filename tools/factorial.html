@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Factorial Calculator — LogicLab JS</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <div class="background-glow"></div>
+  <div class="grid-overlay"></div>
+
+  <nav class="navbar">
+    <a href="../index.html" class="navbar__brand">
+      <span class="navbar__brand-icon">⚡</span>
+      LogicLab JS
+    </a>
+    <button class="navbar__toggle" id="navToggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="navbar__links" id="navLinks">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../index.html#tools-loop">Tools</a></li>
+      <li><a href="../index.html#categories">Categories</a></li>
+    </ul>
+  </nav>
+
+  <main class="page-main">
+    <div class="page-header">
+      <nav class="page-header__breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a>
+        <span>/</span>
+        <a href="../categories/recursion.html">Recursion & Algorithms</a>
+        <span>/</span>
+        <span>Factorial Calculator</span>
+      </nav>
+      <h1 class="page-header__title">Factorial Calculator</h1>
+      <p class="page-header__desc">Compute the factorial of a non-negative integer.</p>
+    </div>
+    <div class="tool-container">
+      <div class="tool-panel">
+        <h2 class="tool-panel__title">Factorial Calculator</h2>
+        <p class="tool-panel__subtitle">Compute the factorial of a non-negative integer.</p>
+
+      <div class="form-group">
+        <label for="factorialInput">Enter a number</label>
+        <input type="number" id="factorialInput" placeholder="e.g. 5" min="0" />
+      </div>
+      <button class="btn-primary" id="calcBtn">Calculate Factorial</button>
+      <div class="tool-result" id="factorialResult"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p class="footer__brand">LogicLab JS</p>
+    <p class="footer__text">Built with precision by Vinaal R · Pure Vanilla HTML, CSS &amp; JavaScript</p>
+  </footer>
+
+  <script src="../js/all-tools.js"></script>
+  <script src="../js/pages.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      initNavToggle();
+      initFactorial();
+    });
+  </script>
+</body>
+</html>
