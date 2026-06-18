@@ -18,7 +18,12 @@ const TOOLS_DATA = [
   { name: 'Word Counter', href: 'tools/word-counter.html', category: 'string', icon: '📝' },
   { name: 'String Reverser', href: 'tools/string-reverser.html', category: 'string', icon: '⇄' },
   { name: 'Vowel Counter', href: 'tools/vowel-counter.html', category: 'string', icon: '♪' },
-  { name: 'Character Frequency', href: 'tools/character-frequency.html', category: 'string', icon: '📊' }
+  { name: 'Character Frequency', href: 'tools/character-frequency.html', category: 'string', icon: '📊' },
+  { name: 'JSON Formatter', href: 'tools/json-formatter.html', category: 'developer', icon: '{}' },
+  { name: 'UUID Generator', href: 'tools/uuid-generator.html', category: 'developer', icon: 'ID' },
+  { name: 'Password Generator', href: 'tools/password-generator.html', category: 'developer', icon: '🔐' },
+  { name: 'Base64 Encoder / Decoder', href: 'tools/base64-encoder-decoder.html', category: 'developer', icon: '64' },
+  { name: 'QR Code Generator', href: 'tools/qr-code-generator.html', category: 'developer', icon: '▦' }
 ];
 
 const CATEGORIES_DATA = [
@@ -53,6 +58,14 @@ const CATEGORIES_DATA = [
     href: 'categories/string.html',
     icon: '✦',
     gradient: 'blue'
+  },
+  {
+    id: 'developer',
+    name: 'Developer Tools',
+    description: 'Format data, generate IDs, encode text, and create secure assets.',
+    href: 'categories/developer-tools.html',
+    icon: '</>',
+    gradient: 'purple'
   }
 ];
 

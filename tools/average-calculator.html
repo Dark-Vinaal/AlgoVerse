@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Average Calculator — LogicLab JS</title>
+  <title>Average Calculator — AlgoVerse</title>
   <link rel="stylesheet" href="../style.css" />
 </head>
 <body>
@@ -13,7 +13,7 @@
   <nav class="navbar">
     <a href="../index.html" class="navbar__brand">
       <span class="navbar__brand-icon">⚡</span>
-      LogicLab JS
+      AlgoVerse
     </a>
     <button class="navbar__toggle" id="navToggle" aria-label="Toggle navigation">
       <span></span><span></span><span></span>
@@ -24,6 +24,8 @@
       <li><a href="../index.html#categories">Categories</a></li>
     </ul>
   </nav>
+
+  <a href="../index.html" class="home-arrow" aria-label="Back to home" title="Back to home">←</a>
 
   <main class="page-main">
     <div class="page-header">
@@ -50,19 +52,24 @@
       <div class="tool-result" id="averageResult"></div>
       </div>
     </div>
+    <div class="education-stack" id="eduStack" data-tool="average-calculator"></div>
   </main>
 
   <footer class="footer">
-    <p class="footer__brand">LogicLab JS</p>
+    <p class="footer__brand">AlgoVerse</p>
     <p class="footer__text">Built with precision by Vinaal R · Pure Vanilla HTML, CSS &amp; JavaScript</p>
   </footer>
 
   <script src="../js/all-tools.js"></script>
+  <script src="../js/education-data.js"></script>
+  <script src="../js/education.js"></script>
   <script src="../js/pages.js"></script>
   <script>
     document.addEventListener('DOMContentLoaded', function () {
       initNavToggle();
       initAverage();
+
+      initEducation();
     });
   </script>
 </body>
